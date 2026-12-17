@@ -1,0 +1,21 @@
+.pipSprite{width:30px;height:30px;image-rendering:pixelated}
+:root .hero .heroText button.meetPip,.meetPip{padding:4px 14px 5px 9px;vertical-align:middle;margin-left:12px;background:#211a44;color:#f8f6ff;border:1px solid #b7a6ff;box-shadow:inset 0 -3px #100b26,2px 2px #100b26}
+.heroText button{vertical-align:middle}
+:root .hero .heroText button.meetPip:hover,.meetPip:hover{background:#392c6a}
+.pipSheet{width:min(530px,94vw);max-height:91dvh;padding:0;color:var(--ink);background:var(--paper);border:2px solid var(--line);border-radius:10px;box-shadow:0 20px 65px #09061f99;text-align:left;overscroll-behavior:contain}
+.pipSheet::backdrop{background:#0d0925bb}
+.pipBody{position:relative;padding:24px;line-height:1.45;font:15px/1.45 'Segoe UI',system-ui,sans-serif}
+.pipIntro{display:flex;align-items:center;gap:18px;background:linear-gradient(125deg,#231c49,#423077);margin:-24px -24px 20px;padding:23px 56px 23px 24px;color:#faf8ff}
+.pipIntro .pipSprite{width:82px;height:82px;filter:drop-shadow(4px 5px #100c29)}
+.pipIntro span{color:#6dfce0;font:13px Silkscreen,monospace}
+.pipIntro h2{font:30px/1.2 Silkscreen,monospace;color:#fff4ba;margin:3px 0}
+:root .hero .pipSheet button.closePip,.pipSheet button.closePip{position:absolute;top:14px;right:14px;color:white;background:#221e46;border:1px solid #9186c2;box-shadow:none;padding:8px}
+.pipExample{padding:14px 16px;background:var(--soft);border-left:3px solid var(--accent)}
+.pipExample p{font:600 16px/1.45 'Segoe UI',system-ui,sans-serif;color:var(--ink);margin:5px 0 0;text-shadow:none;max-width:none}
+.pipBody h3{margin:20px 0 12px}
+.pipStep{display:flex;gap:14px;margin:12px 0}
+.pipStep svg{color:var(--accent);width:21px;height:21px}
+.pipStep p,.pipNote{color:var(--muted);font:14px/1.45 'Segoe UI',system-ui,sans-serif;margin:3px 0 0;max-width:none;text-shadow:none}
+.pipNote{border-top:1px solid var(--line);padding-top:14px;margin-top:18px}
+@media(max-width:540px){.pipIntro .pipSprite{width:52px;height:52px}.pipIntro{gap:11px}.pipIntro h2{font-size:22px}.pipBody{padding:18px}.pipIntro{margin:-18px -18px 16px;padding-left:16px}.pipIntro div{font-size:13px}:root .hero .heroText button.meetPip{margin-left:6px;font-size:13px;padding:5px 8px}.meetPip .pipSprite{width:24px;height:24px}}
+@media(max-width:350px){:root .hero .heroText button.meetPip{display:flex;margin:10px 0 0}}

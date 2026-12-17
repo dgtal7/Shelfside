@@ -1,0 +1,22 @@
+/*
+!/.gitignore
+!/.dockerignore
+!/Dockerfile
+!/compose.yaml
+!/package*.json
+!/README.md
+!/setup.ps1
+!/Start-Shelfside.ps1
+!/Copy password.cmd
+!/backup.ps1
+!/catalog.py
+!/src/
+!/public/
+public/app.js
+**/.env*
+**/*.db*
+**/*.key
+**/*.pem
+**/*.zip
+**/*.xml
+!/.gitattributes
